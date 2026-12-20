@@ -19,8 +19,8 @@ flowchart LR
 
 ## Core Design Principles
 
-1. **Server-side authorization everywhere**
-   - Every permission check (organization membership, staff revocation, expert assignment, client-agency delegation, certificate privacy) is evaluated authoritatively on the server.
+1. **Server-side authorization & commercial quotas everywhere**
+   - Every permission check (organization membership, staff revocation, expert assignment, client-agency delegation, certificate privacy, HR Talent Pool eligibility, and active championship plan quotas) is evaluated authoritatively on the server.
    - Global account roles do not automatically grant access to specific organizations, championships, or private submissions.
 
 2. **Immutable competition records**
@@ -31,8 +31,9 @@ flowchart LR
    - Uploaded participant files are never served directly from public storage or delivered to reviewers prior to verification.
    - Files undergo integrity verification, antivirus scanning, and structural validation inside an isolated execution boundary; any validation error blocks promotion by default.
 
-4. **Privacy-minimized public outputs**
-   - Public certificate verification proves authenticity, placement, team, and publication hash while keeping the recipient's personal name hidden by default until the recipient explicitly opts in.
+4. **Privacy-minimized public outputs & opt-in hiring**
+   - Public certificate verification (`/verify`) and embedded PDF QR codes prove authenticity, placement, team, and publication hash while keeping the recipient's personal name hidden by default until the recipient explicitly opts in.
+   - The HR Talent Pool is strictly opt-in per participant: verified organizations can filter skills, inspect validated HTTPS portfolio links, and maintain private per-organization shortlists without ever receiving participant email addresses.
    - Exported championship protocols expose per-criterion averages, revision counts, and rank lineage without leaking reviewer identities, emails, or internal judging notes.
 
 5. **Internationalization across UI, mail, and PDFs**

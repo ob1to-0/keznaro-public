@@ -30,12 +30,13 @@
 
 ## What Keznaro 1.6.0 Supports
 
-- **Accounts & access control** — email verification, password recovery, authenticator MFA, optional Google sign-in linking, and server-enforced session boundaries.
-- **Teams & discovery** — team recruitment, invitations, leadership transfer, company discovery, and side-by-side comparison.
-- **Verified organizations & agencies** — organization verification, owner recovery, scoped staff roles, bilateral client-agency invitations, reusable templates, and per-event delegation.
+- **Accounts & access control** — email verification, password recovery, authenticator MFA, optional Google OAuth2 sign-in & registration, and server-enforced session boundaries.
+- **Teams & discovery** — team recruitment, invitations, leadership transfer, company discovery, side-by-side comparison, and `.ics` stage schedule exports.
+- **Verified organizations, agencies & plans** — organization verification, owner recovery, scoped staff roles, bilateral client-agency invitations, reusable templates, per-event delegation, and tiered commercial plans (`Starter`, `Organization`, `Enterprise Agency`) with server-enforced active championship quotas.
 - **Structured championship lifecycle** — immutable rule versions, personal roster consent before admission, and private document intake with integrity, antivirus, and structural validation.
-- **Auditable judging & appeals** — named and anonymous expert evaluation, immutable content-hashed result publications, rank-lineage history, appeals, and reassessment workflows.
-- **Verifiable outputs** — Unicode PDF certificates (Latin, Cyrillic, Armenian, CJK) with opt-in public name disclosure, plus JSON, CSV, XLSX, and PDF protocol exports with per-criterion summaries.
+- **Auditable judging & appeals** — split-screen inline PDF review alongside scoring rubrics, named and anonymous expert evaluation, jury discrepancy/outlier detection, immutable content-hashed result publications, rank-lineage history, appeals, and reassessment workflows.
+- **Verifiable outputs** — Unicode PDF certificates (Latin, Cyrillic, Armenian, CJK) with embedded vector QR codes linking to public `/verify` checks, LinkedIn sharing, opt-in public name disclosure, and JSON/CSV/XLSX/PDF protocol exports with per-criterion summaries.
+- **Opt-in HR Talent Pool** — participants choose whether to publish a hiring-ready profile (skills, headline, HTTPS portfolio links, and championship placements); verified organizations search and build private shortlists without exposing participant email addresses.
 - **Internationalization & accessibility** — 12 built-in interface and email locales (`en`, `ru`, `kk`, `uz-Latn`, `ky`, `be`, `az-Latn`, `hy`, `zh-Hans-CN`, `zh-Hant-TW`, `ja-JP`, `ko-KR`), account-bound language preference, light/dark themes, and `prefers-reduced-motion` support.
 
 ---

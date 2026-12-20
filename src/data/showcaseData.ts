@@ -176,8 +176,8 @@ export const LIFECYCLE_STAGES: LifecycleStage[] = [
       ru: "Именное и анонимное оценивание",
     },
     summary: {
-      en: "Experts score only assigned submissions against frozen rubrics. Anonymous mode masks team metadata during evaluation while preserving full server-side auditability.",
-      ru: "Эксперты оценивают только назначенные работы по зафиксированным критериям. Анонимный режим скрывает метаданные команд при оценке, сохраняя полный аудит на сервере.",
+      en: "Experts review assigned PDF submissions in a split-screen workspace beside frozen rubrics. Anonymous mode masks team metadata, while organizers monitor jury score dispersion and outlier flags.",
+      ru: "Эксперты проверяют назначенные PDF-решения в двухпанельном режиме рядом с критериями. Анонимный режим скрывает данные команд, а организатор отслеживает разброс и выбросы оценок жюри.",
     },
     safeguard: {
       en: "Assignments are explicitly scoped per event and stage on the server.",
@@ -258,8 +258,8 @@ export const LIFECYCLE_STAGES: LifecycleStage[] = [
       ru: "Unicode-сертификаты и протоколы",
     },
     summary: {
-      en: "Participants download branded Unicode PDF certificates tied to the published hash. Organizers export structured protocols in JSON, CSV, XLSX, and PDF with per-criterion averages.",
-      ru: "Участники скачивают брендированные Unicode PDF-сертификаты с привязкой к хешу публикации. Организаторы выгружают протоколы в JSON, CSV, XLSX и PDF со средними по критериям.",
+      en: "Participants download branded Unicode PDF certificates with embedded QR codes linking directly to public /verify checks, and share achievements to LinkedIn. Organizers export structured protocols in JSON, CSV, XLSX, and PDF.",
+      ru: "Участники скачивают брендированные Unicode PDF-сертификаты со встроенным QR-кодом на публичную проверку /verify и делятся ими в LinkedIn. Организаторы выгружают протоколы в JSON, CSV, XLSX и PDF.",
     },
     safeguard: {
       en: "Public certificate verification hides personal names by default until the recipient opts in.",
@@ -275,8 +275,8 @@ export const LIFECYCLE_STAGES: LifecycleStage[] = [
     },
     previewRows: [
       {
-        label: { en: "Certificate typography", ru: "Типографика сертификата" },
-        value: { en: "Embedded Unicode fonts (Latin, Cyrillic, CJK)", ru: "Встроенные Unicode-шрифты (латиница, кириллица, CJK)" },
+        label: { en: "Certificate & QR", ru: "Сертификат и QR-код" },
+        value: { en: "Unicode PDF · Vector QR → /verify", ru: "Unicode PDF · Векторный QR → /verify" },
         tone: "success",
       },
       {
@@ -307,16 +307,16 @@ export const ROLE_WORKSPACES: RoleWorkspace[] = [
     },
     capabilities: {
       en: [
-        "Team creation, invitations, and leadership transfer",
+        "Team creation, invitations, leadership transfer, and .ics schedule export",
         "Personal roster consent before organizer admission",
         "Submission receipts with integrity verification",
-        "Appeals, notifications, and opt-in public certificates",
+        "QR PDF certificates, LinkedIn sharing, opt-in PII consent, and HR Talent Pool profile",
       ],
       ru: [
-        "Создание команд, приглашения и передача капитанства",
+        "Создание команд, приглашения, передача капитанства и экспорт расписания .ics",
         "Личное согласие на участие в составе до допуска",
         "Квитанции загрузки с проверкой целостности",
-        "Апелляции, уведомления и управляемая публичность сертификатов",
+        "QR PDF-сертификаты, публикация в LinkedIn, согласие на ФИО и opt-in профиль в HR Talent Pool",
       ],
     },
     boundary: {
@@ -337,16 +337,16 @@ export const ROLE_WORKSPACES: RoleWorkspace[] = [
     },
     capabilities: {
       en: [
-        "Organization verification, owner controls, and scoped staff roles",
-        "Versioned championship rules, stages, and task materials",
+        "Organization verification, owner controls, scoped staff, and plan quotas",
+        "Versioned championship rules, stages, task materials, and jury outlier checks",
         "Publication previews, immutable releases, and appeal adjudication",
-        "Branded PDF/XLSX/CSV/JSON protocols and participation analytics",
+        "Opt-in HR Talent Pool with private shortlists (zero email exposure) & branded protocols",
       ],
       ru: [
-        "Верификация организации, владелец и разграничение ролей сотрудников",
-        "Версионируемые правила, этапы и материалы заданий",
+        "Верификация организации, владелец, роли сотрудников и квоты тарифного плана",
+        "Версионируемые правила, этапы, задания и контроль разброса оценок жюри",
         "Предпросмотр публикаций, неизменяемые выпуски и разбор апелляций",
-        "Брендированные протоколы PDF/XLSX/CSV/JSON и аналитика",
+        "Opt-in база талантов HR с приватными шортлистами (без утечки email) и протоколы",
       ],
     },
     boundary: {
@@ -368,13 +368,13 @@ export const ROLE_WORKSPACES: RoleWorkspace[] = [
     capabilities: {
       en: [
         "Event-scoped availability and explicit reviewer assignments",
-        "Structured per-criterion scoring and review revision history",
+        "Split-screen inline PDF preview alongside structured rubric scoring",
         "Anonymous evaluation mode masking team identity metadata",
         "Protected workspace separated from organizer administrative controls",
       ],
       ru: [
         "Доступность по конкретному чемпионату и явные назначения",
-        "Оценка по критериям и версионная история проверок",
+        "Двухпанельный предпросмотр PDF рядом с формой оценки по критериям",
         "Анонимный режим со скрытием метаданных команды",
         "Изолированный кабинет без доступа к административным настройкам",
       ],
