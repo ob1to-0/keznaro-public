@@ -31,10 +31,12 @@ flowchart LR
    - Uploaded participant files are never served directly from public storage or delivered to reviewers prior to verification.
    - Files undergo integrity verification, antivirus scanning, and structural validation inside an isolated execution boundary; any validation error blocks promotion by default.
 
-4. **Privacy-minimized public outputs & opt-in hiring**
+4. **Privacy-minimized public outputs, sanitized microsites & opt-in hiring**
    - Public certificate verification (`/verify`) and embedded PDF QR codes prove authenticity, placement, team, and publication hash while keeping the recipient's personal name hidden by default until the recipient explicitly opts in.
+   - Event Microsite metadata (welcome copy, prize pools, sponsor cards, and FAQ items) accepts strictly validated plain text and `https://` partner URLs only — no raw HTML, CSS, or scripts are accepted anywhere.
+   - Branded **Executive Sponsor Report PDFs** and exported championship protocols expose aggregate funnel counts, per-criterion averages, revision counts, and rank lineage without leaking personal participant emails, reviewer identities, or internal judging notes.
+   - Balanced jury auto-assignment enforces team roster conflict-of-interest exclusion server-side before creating review grants.
    - The HR Talent Pool is strictly opt-in per participant: verified organizations can filter skills, inspect validated HTTPS portfolio links, and maintain private per-organization shortlists without ever receiving participant email addresses.
-   - Exported championship protocols expose per-criterion averages, revision counts, and rank lineage without leaking reviewer identities, emails, or internal judging notes.
 
 5. **Internationalization across UI, mail, and PDFs**
    - Interface bundles, transactional emails, and embedded-font PDF documents share consistent 12-locale support across Latin, Cyrillic, Armenian, and CJK scripts.
