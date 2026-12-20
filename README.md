@@ -1,35 +1,83 @@
-# CaseBridge — public scaffold
+# Keznaro — Public Product Showcase
 
-The public presentation layer of CaseBridge: basic UI components, a minimal layout, and distribution information. The complete implementation is maintained in a separate private repository.
+**Keznaro** is an international team workspace and case-championship platform. Teams form rosters and submit validated solutions; verified organizations and agencies publish versioned rules and results; experts evaluate assigned work in named or anonymous mode.
 
-## Included
+- **Live platform:** [keznaro.com](https://keznaro.com)
+- **Current platform release:** `1.6.0`
+- **Public support contact:** `support@keznaro.com`
+- **Documentation:** [Architecture Overview](ARCHITECTURE.md) · [Security Policy](SECURITY.md) · [Distribution](DISTRIBUTION.md) · [License](LICENSE)
 
-- A React/TypeScript/Vite layout shell.
-- PageHeader and SkeletonGrid presentation components.
-- A small responsive light/dark stylesheet.
-- Licensing and distribution notices.
+> **Scope notice:** This public repository contains the standalone interactive UI showcase, public architecture/security overview, and distribution notices. The complete production backend, database migrations, deployment manifests, and operational tooling are maintained in a separate private repository.
 
-## Kept private
+---
 
-Authentication, email verification/recovery, MFA, sessions, throttling, database schema, team/company rules, administration, audit persistence, and internal deployment configuration are not included here. This repository starts with a new history and does not import the private repository's commits or tags.
+## Live Platform Preview
 
-## Run this preview
+| Dark theme (`1440×900`) | Light theme (`1440×900`) |
+| --- | --- |
+| ![Keznaro welcome page in dark theme](docs/screenshots/keznaro-welcome-dark.png) | ![Keznaro welcome page in light theme](docs/screenshots/keznaro-welcome-light.png) |
 
-Requires Node.js 22.12+.
+<details>
+<summary>Mobile responsive preview (<code>390×844</code>)</summary>
 
-~~~sh
+<p align="center">
+  <img src="docs/screenshots/keznaro-welcome-mobile.png" alt="Keznaro welcome page on mobile" width="320" />
+</p>
+
+</details>
+
+---
+
+## What Keznaro 1.6.0 Supports
+
+- **Accounts & access control** — email verification, password recovery, authenticator MFA, optional Google sign-in linking, and server-enforced session boundaries.
+- **Teams & discovery** — team recruitment, invitations, leadership transfer, company discovery, and side-by-side comparison.
+- **Verified organizations & agencies** — organization verification, owner recovery, scoped staff roles, bilateral client-agency invitations, reusable templates, and per-event delegation.
+- **Structured championship lifecycle** — immutable rule versions, personal roster consent before admission, and private document intake with integrity, antivirus, and structural validation.
+- **Auditable judging & appeals** — named and anonymous expert evaluation, immutable content-hashed result publications, rank-lineage history, appeals, and reassessment workflows.
+- **Verifiable outputs** — Unicode PDF certificates (Latin, Cyrillic, Armenian, CJK) with opt-in public name disclosure, plus JSON, CSV, XLSX, and PDF protocol exports with per-criterion summaries.
+- **Internationalization & accessibility** — 12 built-in interface and email locales (`en`, `ru`, `kk`, `uz-Latn`, `ky`, `be`, `az-Latn`, `hy`, `zh-Hans-CN`, `zh-Hant-TW`, `ja-JP`, `ko-KR`), account-bound language preference, light/dark themes, and `prefers-reduced-motion` support.
+
+---
+
+## Included vs. Kept Private
+
+| Included in `keznaro-public` | Maintained privately |
+| --- | --- |
+| Interactive React/TypeScript/Vite product showcase with synthetic demo data | Complete backend source code, API implementations, and domain rules |
+| High-level product architecture and security overview | Database schema, SQL migrations, and operational playbooks |
+| Live public welcome-page screenshots (`keznaro.com`) | Deployment infrastructure, secrets, and environment configuration |
+| Inspectable legacy MIT UI primitives (`PageHeader`, `SkeletonGrid`) | Internal test fixtures, private audit logs, and full Git history |
+| Public license, distribution terms, and allowlist/leak verification script | Private releases and commercial deployment packages |
+
+This repository starts from an independent Git history and never imports commits, tags, or internal artifacts from the private core repository.
+
+---
+
+## Run the Interactive Showcase Locally
+
+Requires **Node.js 22.12+**.
+
+```sh
 npm ci
 npm run dev
-~~~
+```
 
-Build with npm run build. This is a static preview with no working account/domain features; it is not the complete application. See [distribution information](DISTRIBUTION.md) for application packages and requirements.
+Build and verify the public allowlist & leak guard:
 
-## Permissions
+```sh
+npm run build
+npm run verify
+```
 
-Original material published under the [CaseBridge Personal Use License](LICENSE) may be downloaded for personal, non-commercial use. Redistribution, commercial service use, and reuse in other products require separate permission. Preserve authorship and notices; do not claim the project as your own.
+> This local app is a standalone static showcase backed purely by synthetic demo data. It does not connect to a live backend or contain account, authentication, or database logic. For the live product, visit [keznaro.com](https://keznaro.com).
 
-The two legacy presentation components retain their MIT permissions. Earlier full CaseBridge releases published under MIT retain their original grants. See [third-party and legacy notices](THIRD_PARTY_NOTICES.md).
+---
 
-GitHub repository permissions protect the owner's branches. They do not prevent people from downloading or editing local copies, and a public repository can be viewed/forked under GitHub's terms. Published browser code and distributed binaries cannot be promised to be unreadable.
+## Licensing & Authorship
 
-Author: [ob1to-0](https://github.com/ob1to-0).
+Original material published in this repository is governed by the [Keznaro Personal Use License](LICENSE) (personal, non-commercial viewing and evaluation; redistribution and commercial reuse require written permission).
+
+Previously distributed CaseBridge `1.0.0` / `1.1.0` releases and the two legacy presentation components (`src/components/PageHeader.tsx`, `src/components/SkeletonGrid.tsx`) retain their original MIT permissions; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and [LICENSES/MIT-legacy.txt](LICENSES/MIT-legacy.txt).
+
+Author: [ob1to-0](https://github.com/ob1to-0) · Contact: `support@keznaro.com`

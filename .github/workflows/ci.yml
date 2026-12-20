@@ -1,9 +1,9 @@
-name: Public scaffold checks
+name: Public showcase checks
 on: [push, pull_request]
 permissions:
   contents: read
 jobs:
-  preview:
+  showcase:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -14,5 +14,5 @@ jobs:
       - run: npm ci
       - run: npm run build
       - run: npm audit --audit-level=high
-      - name: Verify public file allowlist
-        run: node scripts/verify-public.mjs
+      - name: Verify public file allowlist and leak guard
+        run: npm run verify
